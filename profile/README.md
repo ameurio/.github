@@ -1,25 +1,12 @@
-<img src="./assets/header-rounded.png" alt="Yasser Ameur — From idea to MVP in weeks. Helping founders ship faster." width="100%" />
-
-<br />
-
-# Hey, I’m Yasser 👋
-
-**Independent senior software engineer working with startups.**
-
-I help founders turn ideas into products—from early MVPs to software that scales. I work across AI, SaaS, web, and mobile, bringing hands-on engineering and product thinking to every project.
-
-I care about shipping quickly, keeping code maintainable, and building things people enjoy using.
-
-### Selected work
-
-- [Currai](https://currai.app/) — AI observability.
-- [Dubchat](https://dub.chat/) — Real-time voice translation.
-- [Oncyber](https://oncyber.com/) — Immersive virtual worlds.
-- [AWE](https://awe.box/) — Virtual experiences.
-- [Skineat AI](https://skineat.app/) — AI food scanning.
-
-### Let’s work together
-
-Building something new or growing an existing product? Let’s talk.
-
-[Portfolio](https://ameurio.me/) · [Book a call](https://cal.com/ameurio/15min) · [Email](mailto:yasser@ameurio.me)
+<!-- Keep the image links adjacent so the two buttons sit flush with the intro. -->
+<p align="center">
+  <a href="https://ameurio.me/"><picture><source
+    media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/ameurio/.github/main/profile/assets/intro-mobile.png"><img
+    src="./assets/intro.png" width="100%" align="top" alt="I’m Yasser Ameur, senior software engineer and founder of Ameurio. I help founders launch products in weeks. I work with startups from day one, building mobile apps, AI tools and 3D worlds that run in your browser."></picture></a><a
+  href="mailto:yasser@ameurio.me"><picture><source
+    media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/ameurio/.github/main/profile/assets/contact-mobile.png"><img
+    src="./assets/contact.png" width="50%" align="top" alt="Get in touch"></picture></a><a
+  href="https://ameurio.me/work"><picture><source
+    media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/ameurio/.github/main/profile/assets/work-mobile.png"><img
+    src="./assets/work.png" width="50%" align="top" alt="Works"></picture></a>
+</p>
